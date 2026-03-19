@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitals Dashboard | Alex.Dev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { slate: { 850: '#151f32', 900: '#0F172A' } } } } }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/projectsData.js"></script>
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/main.js" defer></script>
+</head>
+<body class="bg-slate-900 text-slate-200 antialiased">
+    <custom-header depth=".."></custom-header>
+    <main class="pt-24 pb-12">
+        <!-- Banner -->
+        <!-- Banner -->
+        <section id="project-banner-container" data-id="project-2" class="container mx-auto px-6 md:px-12 py-12" data-aos="fade-up">
+            <!-- Project banner will be injected here by main.js -->
+        </section>
+
+        <!-- Content -->
+        <section class="container mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-3 gap-12 mt-12">
+            <div class="md:col-span-2 space-y-12">
+                <!-- Sommaire -->
+                <div class="bg-slate-800/30 p-6 rounded-2xl border border-slate-700/50" data-aos="fade-up">
+                    <h2 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="list" class="w-5 h-5 text-purple-400"></i> Sommaire
+                    </h2>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="#challenge" class="text-slate-400 hover:text-purple-400 flex items-center gap-2 transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i> Le Challenge
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#solution" class="text-slate-400 hover:text-purple-400 flex items-center gap-2 transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i> La Solution
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#impact" class="text-slate-400 hover:text-purple-400 flex items-center gap-2 transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i> Impact Metrics
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="challenge" class="scroll-mt-24" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="target" class="w-6 h-6 text-purple-400"></i> Le Challenge
+                    </h2>
+                    <p class="text-slate-400 leading-relaxed text-lg">
+                        L'équipe SRE manquait de visibilité en temps réel sur l'état d'un parc de plusieurs milliers de serveurs. Les solutions existantes n'étaient pas adaptées : les dashboards standards mettaient plusieurs secondes à se rafraîchir et surchargeaient l'API avec des requêtes HTTP fréquentes (polling).
+                    </p>
+                </div>
+                <div id="solution" class="scroll-mt-24" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-6 h-6 text-emerald-400"></i> La Solution
+                    </h2>
+                    <p class="text-slate-400 leading-relaxed text-lg mb-4">
+                        J'ai conçu de zéro une interface de supervision ultra-réactive tirant parti des communications bidirectionnelles et du rendu graphique performant.
+                    </p>
+                    <ul class="list-none space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="arrow-right-circle" class="w-5 h-5 text-purple-400 mt-1 flex-shrink-0"></i>
+                            Migration du polling HTTP vers un flux WebSockets bidirectionnel, réduisant drastiquement l'overhead réseau.
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="arrow-right-circle" class="w-5 h-5 text-purple-400 mt-1 flex-shrink-0"></i>
+                            Développement de composants UI complexes avec Vue 3 (Composition API) pour une gestion d'état locale propre.
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="arrow-right-circle" class="w-5 h-5 text-purple-400 mt-1 flex-shrink-0"></i>
+                            Intégration de D3.js et Canvas pour rendre 60 frames par seconde sur des graphiques projetant des centaines de milliers de points de données.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="impact" class="scroll-mt-24 bg-slate-800/50 p-8 rounded-2xl border border-slate-700 h-max sticky top-32" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="text-xl font-bold text-white mb-6">Impact Metrics</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="text-3xl font-bold text-purple-400 mb-1">< 50ms</div>
+                        <div class="text-sm text-slate-400">Délai d'affichage des alertes</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-emerald-400 mb-1">-90%</div>
+                        <div class="text-sm text-slate-400">Charge sur le serveur d'API backend</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-sky-400 mb-1">60 fps</div>
+                        <div class="text-sm text-slate-400">Fluidité de rendu des graphes</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <custom-footer depth=".."></custom-footer>
+</body>
+</html>

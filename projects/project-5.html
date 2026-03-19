@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honda CM125 Scrambler | Alexis Michelin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { slate: { 850: '#151f32', 900: '#0F172A' } } } } }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/projectsData.js"></script>
+    <script src="../assets/js/components.js"></script>
+    <script src="../assets/js/main.js" defer></script>
+</head>
+
+<body class="bg-slate-900 text-slate-200 antialiased">
+    <custom-header depth=".."></custom-header>
+    <main class="pt-24 pb-12">
+        <!-- Banner -->
+        <section id="project-banner-container" data-id="project-5" class="container mx-auto px-6 md:px-12 py-12" data-aos="fade-up">
+            <!-- Project banner will be injected here by main.js -->
+        </section>
+
+        <!-- Content -->
+        <section class="container mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-3 gap-12 mt-12">
+            <div class="md:col-span-2 space-y-12">
+                <!-- Sommaire -->
+                <div class="bg-slate-800/30 p-6 rounded-2xl border border-slate-700/50" data-aos="fade-up">
+                    <h2 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="list" class="w-5 h-5 text-sky-400"></i> Sommaire
+                    </h2>
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="#challenge" class="text-slate-400 hover:text-sky-400 flex items-center gap-2 transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i> Le Challenge
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#solution" class="text-slate-400 hover:text-sky-400 flex items-center gap-2 transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i> La Solution
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#impact" class="text-slate-400 hover:text-sky-400 flex items-center gap-2 transition-colors">
+                                <i data-lucide="chevron-right" class="w-4 h-4"></i> Impact Metrics
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="challenge" class="scroll-mt-24" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="target" class="w-6 h-6 text-sky-400"></i> Le Challenge
+                    </h2>
+                    <p class="text-slate-400 leading-relaxed text-lg">
+                        Notre client, une startup Fintech en forte croissance, connaissait des temps d'arrêt
+                        inacceptables lors des pics de transactions. Leur ancien système monolithique en Node.js ne
+                        pouvait pas gérer plus de 500 transactions par seconde (TPS), créant des goulots d'étranglement
+                        et des erreurs pour les utilisateurs finaux. L'objectif était de multiplier par 20 la capacité
+                        de traitement tout en maintenant une stricte cohérence des données.
+                    </p>
+                </div>
+                <div id="solution" class="scroll-mt-24" data-aos="fade-up">
+                    <h2 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-6 h-6 text-emerald-400"></i> La Solution
+                    </h2>
+                    <p class="text-slate-400 leading-relaxed text-lg mb-4">
+                        J'ai dirigé la transition vers une architecture orientée événements (Event-Driven Architecture)
+                        en utilisant <strong>Golang</strong> pour sa performance concurrentielle et <strong>Apache
+                            Kafka</strong> comme bus de messages distribué.
+                    </p>
+                    <ul class="list-none space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="arrow-right-circle" class="w-5 h-5 text-sky-400 mt-1 flex-shrink-0"></i>
+                            Découpage du monolithe en microservices indépendants : validation, détection de fraude et
+                            processing des transactions.
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="arrow-right-circle" class="w-5 h-5 text-sky-400 mt-1 flex-shrink-0"></i>
+                            Implémentation du pattern Saga pour garantir l'atomicité et l'intégrité des transactions
+                            distribuées sans utiliser de verrous bloquants.
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="arrow-right-circle" class="w-5 h-5 text-sky-400 mt-1 flex-shrink-0"></i>
+                            Mise en place d'une base de données partitionnée (PostgreSQL) optimisée pour les écritures
+                            massives et les lectures rapides.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="impact" class="scroll-mt-24 bg-slate-800/50 p-8 rounded-2xl border border-slate-700 h-max sticky top-32" data-aos="fade-up"
+                data-aos-delay="100">
+                <h3 class="text-xl font-bold text-white mb-6">Impact Metrics</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="text-3xl font-bold text-sky-400 mb-1">10,000+</div>
+                        <div class="text-sm text-slate-400">Transactions par seconde</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-emerald-400 mb-1">99.999%</div>
+                        <div class="text-sm text-slate-400">Uptime (Disponibilité)</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-purple-400 mb-1">-85%</div>
+                        <div class="text-sm text-slate-400">Réduction de la latence p99</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <custom-footer depth=".."></custom-footer>
+</body>
+
+</html>

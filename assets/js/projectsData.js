@@ -1,0 +1,72 @@
+const projectsData = {
+    "project-5": {
+        id: "project-5",
+        title: "Module Head Tracking FatShark",
+        category: "mécatronique",
+        date: "2026-02-01",
+        tags: ["Arduino", "FPV", "I2C", "Gyro/Acc", "Impression 3D"],
+        shortDesc: "Conception et intégration d'un module de détection de mouvements de tête (Head Tracker) custom pour lunettes FPV, permettant le pilotage immersif d'une nacelle caméra.",
+        icon: "glasses",
+        image: "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=800",
+        textColor: "text-amber-400",
+        hoverTextColor: "hover:text-amber-300",
+        iconColor: "text-amber-500",
+        bgGradient: "from-amber-500/20 to-orange-600/20"
+    },
+    "project-4": {
+        id: "project-4",
+        title: "Stallion VTOL",
+        category: "mécatronique",
+        date: "2026-03-01",
+        tags: ["3D Printing", "Electronics", "Aerodynamics", "Software"],
+        shortDesc: "Construction, assemblage et optimisation de l'avion Stallion de chez Flightory dans sa version VTOL (Vertical Take-Off and Landing).",
+        icon: "plane",
+        image: "assets/images/stallion_vtol_accueil.jpg",
+        textColor: "text-emerald-400",
+        hoverTextColor: "hover:text-emerald-300",
+        iconColor: "text-emerald-500",
+        bgGradient: "from-emerald-500/20 to-cyan-600/20"
+    },
+    "project-3": {
+        id: "project-3",
+        title: "GreenGrid API",
+        category: "pro",
+        date: "2025-11-15",
+        tags: ["Node.js", "Redis", "Docker", "GraphQL"],
+        shortDesc: "API REST publique ultra-performante pour l'optimisation de la consommation énergétique des data-centers.",
+        icon: "leaf",
+        image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
+        textColor: "text-emerald-400",
+        hoverTextColor: "hover:text-emerald-300",
+        iconColor: "text-emerald-500",
+        bgGradient: "from-emerald-500/20 to-cyan-600/20"
+    },
+    "project-2": {
+        id: "project-2",
+        title: "Vitals Dashboard",
+        category: "pro",
+        date: "2025-08-10",
+        tags: ["Vue 3", "WebSockets", "D3.js"],
+        shortDesc: "Interface de monitoring en temps réel pour infrastructures cloud complexes. Ultra-rapide via WebSockets.",
+        icon: "activity",
+        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+        textColor: "text-purple-400",
+        hoverTextColor: "hover:text-purple-300",
+        iconColor: "text-purple-500",
+        bgGradient: "from-purple-500/20 to-pink-600/20"
+    },
+    "project-1": {
+        id: "project-1",
+        title: "Honda CM125 Scrambler",
+        category: "moto",
+        date: "2025-05-01",
+        tags: ["Mécanique", "Électricité", "Design", "Sellerie"],
+        shortDesc: "Restauration et modification d'une moto classique en scrambler sur mesure. Un travail approfondi sur la mécanique et l'électricité.",
+        icon: "wrench",
+        image: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=800&q=80",
+        textColor: "text-sky-400",
+        hoverTextColor: "hover:text-sky-300",
+        iconColor: "text-sky-400",
+        bgGradient: "from-sky-500/20 to-purple-600/20"
+    }
+};

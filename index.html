@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Alexis Michelin, Mechanical and Mechatronic Engineer. Speciliazed in conception and automation">
+    <title>Alex | Senior Software Engineer</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slate: {
+                            850: '#151f32',
+                            900: '#0F172A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Scripts -->
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom Components & Main JS -->
+    <script src="./assets/js/projectsData.js"></script>
+    <script src="./assets/js/components.js"></script>
+    <script src="./assets/js/main.js" defer></script>
+</head>
+
+<body class="bg-slate-900 text-slate-200 antialiased selection:bg-sky-500/30">
+
+    <!-- Header Component -->
+    <custom-header depth="."></custom-header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+            <!-- Background glow -->
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-sky-500/20 rounded-full blur-[120px] -z-10"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/20 rounded-full blur-[120px] -z-10"></div>
+
+            <div class="container mx-auto px-6 md:px-12 flex flex-col-reverse md:flex-row items-center gap-12">
+                <div class="flex-1 space-y-8" data-aos="fade-up">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-sm font-medium text-slate-300 shadow-xl">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Disponible pour de nouveaux défis
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold tracking-tight leading-tight">
+                        Construire des solutions <br>
+                        <span class="text-gradient">Robustes & Scalables</span>
+                    </h1>
+                    <p class="text-lg text-slate-400 max-w-xl leading-relaxed">
+                        Ingénieur mécanique et mécatronique junior avec 3 ans d'expérience dans la conception et
+                        l'automatisation au sein d'un bureau des méthodes.
+                        Spécialisé en robot Fanuc.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 pt-4">
+                        <a href="#projects"
+                            class="px-8 py-3.5 rounded-full bg-gradient-accent text-white font-semibold hover:opacity-90 transition-opacity shadow-lg shadow-sky-500/25 flex items-center gap-2">
+                            Voir mes projets
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="mailto:contact@example.com"
+                            class="px-8 py-3.5 rounded-full bg-slate-800 border border-slate-700 text-white font-medium hover:bg-slate-700 transition-colors flex items-center gap-2">
+                            Me contacter
+                        </a>
+                    </div>
+                </div>
+                <!-- Profile Image -->
+                <div class="flex-1 flex justify-center md:justify-end" data-aos="fade-left" data-aos-delay="200">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 group">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-tr from-sky-400 to-purple-500 rounded-3xl rotate-6 opacity-30 group-hover:opacity-50 blur-lg transition-opacity duration-500">
+                        </div>
+                        <img src="./assets/images/Alexis%20Michelin.JPG"
+                            alt="Alexis Michelin"
+                            class="relative w-full h-full object-cover rounded-3xl border border-slate-700 shadow-2xl grayscale group-hover:grayscale-0 transition-all duration-500" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline -->
+        <section id="experience" class="py-24 relative">
+            <div class="container mx-auto px-6 md:px-12 max-w-4xl">
+                <div class="mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Parcours <span
+                            class="text-white">Professionnel</span></h2>
+                    <div class="w-20 h-1 bg-gradient-accent rounded-full"></div>
+                </div>
+
+                <div class="relative border-l border-slate-800 ml-3 md:ml-0 space-y-12">
+
+                    <!-- Poclain Hydraulics -->
+                    <div class="relative pl-8 md:pl-10" data-aos="fade-up">
+                        <div class="absolute -left-[5px] top-6 w-2.5 h-2.5 rounded-full bg-sky-400 timeline-dot"></div>
+                        <div
+                            class="bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700/50 hover:border-slate-600 transition-colors">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center border border-slate-700">
+                                        <i data-lucide="bike" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-white">Alternance ingénieur Méthodes</h3>
+                                        <div class="text-sky-400 font-medium">Poclain Hydraulics</div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="font-mono text-sm text-slate-400 bg-slate-900 px-3 py-1 rounded-full border border-slate-800">
+                                    Sept 2024 — Présent
+                                </div>
+                            </div>
+                            <p class="text-slate-400 leading-relaxed mb-4">
+                                Chef de projet d'étude et d'implantation d'un robot collaboratif Fanuc au sein de
+                                l'entreprise. Gain de charge opérateur de 50%. Etude et analyse des TUMO et TUMA des
+                                lignes de production. </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">Créo</span>
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">Fanuc
+                                    TP</span>
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">Excel</span>
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">Powerpoint</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soitec -->
+                    <div class="relative pl-8 md:pl-10" data-aos="fade-up">
+                        <div
+                            class="absolute -left-[5px] top-6 w-2.5 h-2.5 rounded-full bg-purple-400 timeline-dot shadow-[0_0_10px_rgba(167,139,250,0.5)]">
+                        </div>
+                        <div
+                            class="bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700/50 hover:border-slate-600 transition-colors">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center border border-slate-700">
+                                        <i data-lucide="wrench" class="w-6 h-6 text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-white">Technicien de maintenance</h3>
+                                        <div class="text-purple-400 font-medium">Soitec</div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="font-mono text-sm text-slate-400 bg-slate-900 px-3 py-1 rounded-full border border-slate-800">
+                                    2022 — 2024
+                                </div>
+                            </div>
+                            <p class="text-slate-400 leading-relaxed mb-4">
+                                Maintenance des équipements de production. Analyse des priorités des tâches et des
+                                équipements à réparer. Création de procédure de maintenance. Formation des
+                                collaborateurs.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">C++</span>
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">Python</span>
+                                <span
+                                    class="px-3 py-1 text-xs font-mono text-slate-300 bg-slate-900 rounded-md border border-slate-800">AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google -->
+                    <div class="relative pl-8 md:pl-10" data-aos="fade-up">
+                        <div class="absolute -left-[5px] top-6 w-2.5 h-2.5 rounded-full bg-slate-500"></div>
+                        <div class="bg-slate-800/30 p-8 rounded-2xl border border-slate-800">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center border border-slate-800">
+                                        <i data-lucide="search" class="w-6 h-6 text-slate-400"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold text-slate-200">Software Engineer II</h3>
+                                        <div class="text-slate-400 font-medium">Google</div>
+                                    </div>
+                                </div>
+                                <div class="font-mono text-sm text-slate-500">
+                                    2015 — 2018
+                                </div>
+                            </div>
+                            <p class="text-slate-500 leading-relaxed">
+                                Refonte complète de l'interface interne des outils de monitoring. Migration des services
+                                legacy monolithiques vers des microservices gRPC.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Bento Grid -->
+        <section id="projects" class="py-24 relative bg-slate-900/50">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:flex justify-between items-end" data-aos="fade-up">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4">Projets <span class="text-white">Récents</span>
+                        </h2>
+                        <div class="w-20 h-1 bg-gradient-accent rounded-full"></div>
+                    </div>
+                    <p class="text-slate-400 max-w-md mt-6 md:mt-0">
+                        Une sélection de mes travaux les plus impactants, alliant ultra-performance, scalabilité
+                        horizontale et design minimaliste.
+                    </p>
+                </div>
+
+                <div id="projects-grid-container" data-is-root="true" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Project cards will be injected here dynamically by main.js from projectsData.js -->
+                </div>
+
+                <div class="mt-12 text-center" data-aos="fade-up">
+                    <a href="./projects/index.html" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-slate-800 border border-slate-700 text-white font-medium hover:bg-slate-700 transition-colors">
+                        Voir tous les projets
+                        <i data-lucide="grid" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <custom-footer depth="."></custom-footer>
+
+</body>
+
+</html>

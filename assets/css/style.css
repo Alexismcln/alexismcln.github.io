@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #0F172A;
+    color: #E2E8F0;
+    overflow-x: hidden;
+}
+
+.font-mono {
+    font-family: 'Fira Code', monospace;
+}
+
+/* Custom Gradients */
+.text-gradient {
+    background: linear-gradient(135deg, #38BDF8, #A78BFA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.bg-gradient-accent {
+    background: linear-gradient(135deg, #38BDF8, #A78BFA);
+}
+
+/* Custom hover effects for Bento Grid */
+.bento-card {
+    transition: all 0.3s ease;
+}
+
+.bento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.15), 0 0 40px rgba(167, 139, 250, 0.1);
+    border-color: rgba(167, 139, 250, 0.3);
+}
+
+.bento-card:hover .bento-img {
+    filter: brightness(1.1);
+    transform: scale(1.05);
+}
+
+/* Glassmorphism utils */
+.glass-nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background-color: rgba(15, 23, 42, 0.8) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Timeline specific */
+.timeline-dot {
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
